@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
-import { useLocation } from 'react-router';
 import { SectionLink } from '../components/SectionLink';
 import { WhatsAppLink } from '../components/WhatsAppLink';
 import { navigation, routes } from '../data/site';
 
 export function Header() {
-  const { pathname, hash } = useLocation();
+  const [hash, setHash] = useState(() => window.location.hash);
   const [isScrolled, setIsScrolled] = useState(() => window.scrollY > 12);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -23,8 +22,13 @@ export function Header() {
   }, []);
 
   useEffect(() => {
-    setIsMenuOpen(false);
-  }, [pathname, hash]);
+    const updateHash = () => {
+      setHash(window.location.hash);
+      setIsMenuOpen(false);
+    };
+    window.addEventListener('hashchange', updateHash);
+    return () => window.removeEventListener('hashchange', updateHash);
+  }, []);
 
   useEffect(() => {
     if (!isMenuOpen) return;
@@ -52,7 +56,7 @@ export function Header() {
       </button>
       <nav className="main-nav" id="main-navigation" aria-label="Navegación principal">
         {navigation.map(({ label, to }) => (
-          <SectionLink key={to} to={to} aria-current={pathname === '/' && `/${hash}` === to ? 'location' : undefined} onClick={() => setIsMenuOpen(false)}>
+          <SectionLink key={to} to={to} aria-current={`/${hash}` === to ? 'location' : undefined} onClick={() => setIsMenuOpen(false)}>
             {label}
           </SectionLink>
         ))}

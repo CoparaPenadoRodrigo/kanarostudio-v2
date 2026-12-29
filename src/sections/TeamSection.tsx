@@ -13,7 +13,7 @@ export function TeamSection() {
           <p>Somos Karla, Nathalie y Rodrigo.</p>
         </div>
         <div className="team-image-wrap">
-          <img className="team-image" src="/assets/kanarostudio_team.webp" alt="Equipo de Kanaro" width="1392" height="1104" loading="lazy" decoding="async" />
+          <img className="team-image" src="/images/teamKanaro.webp" alt="Karla, Nathalie y Rodrigo colaboran en un proyecto en la oficina de KanaroStudio" width="1098" height="780" loading="lazy" decoding="async" />
         </div>
       </div>
       <p className="team-note" data-reveal>Y juntos somos Kanaro, un estudio boutique creativo en Lima donde estrategia, diseño y tecnología trabajan juntas para convertir ideas en experiencias y soluciones que funcionan.</p>

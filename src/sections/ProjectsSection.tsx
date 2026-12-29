@@ -42,7 +42,7 @@ export function ProjectsSection() {
         <button className="project-lightbox-close" type="button" aria-label="Cerrar imagen ampliada" onClick={() => dialogRef.current?.close()}>
           ×
         </button>
-        {activeProject && <img src={activeProject.image} alt={activeProject.alt} />}
+        {activeProject && <img src={activeProject.image} alt={activeProject.alt} width="615" height="501" decoding="async" />}
       </dialog>
     </section>
   );

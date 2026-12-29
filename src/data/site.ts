@@ -23,13 +23,13 @@ export const footerNavigation: { label: string; to: string }[] = [
 ];
 
 export const clients: { name: string; image: string; compact?: boolean; extraCompact?: boolean }[] = [
-  { name: 'Agencia Startgo', image: new URL('../../img/agenciastartgo_kanarostudio.webp', import.meta.url).href },
-  { name: 'Club Deportivo El Golazo', image: new URL('../../img/clubdepotivoelgolazo_kanarostudio.png', import.meta.url).href, compact: true },
-  { name: 'Keit Estética Spa', image: new URL('../../img/keitsteticaspa_kanarostudio.webp', import.meta.url).href, compact: true, extraCompact: true },
-  { name: 'Leyder Núñez', image: new URL('../../img/leydernuñez_kanarostudio.webp', import.meta.url).href, compact: true },
-  { name: 'Luisa Abanto Coach', image: new URL('../../img/luisabantocoach_kanarostudio.webp', import.meta.url).href, compact: true },
-  { name: 'Mariluz Ingbrigtson', image: new URL('../../img/mariluzbrigtson_kanarostudio.webp', import.meta.url).href, compact: true },
-  { name: 'Sommedics Gram', image: new URL('../../img/sommedicsgram_kanarostudio.webp', import.meta.url).href },
+  { name: 'Agencia Startgo', image: '/images/client-agencia-startgo.webp' },
+  { name: 'Club Deportivo El Golazo', image: '/images/client-club-deportivo-el-golazo.png', compact: true },
+  { name: 'Keit Estética Spa', image: '/images/client-keit-estetica-spa.webp', compact: true, extraCompact: true },
+  { name: 'Leyder Núñez', image: '/images/client-leyder-nunez.webp', compact: true },
+  { name: 'Luisa Abanto Coach', image: '/images/client-luisa-abanto-coach.webp', compact: true },
+  { name: 'Mariluz Ingbrigtson', image: '/images/client-mariluz-ingbrigtson.webp', compact: true },
+  { name: 'Sommedics Gram', image: '/images/client-sommedics-gram.webp' },
 ];
 
 export const steps = [
@@ -113,12 +113,12 @@ export const services = [
 ];
 
 export const projects = [
-  { id: 1, image: new URL('../../img/luisabantocoach_web_kanarostudio.webp', import.meta.url).href, alt: 'Luis Abanto Coach confió en nosotros' },
-  { id: 2, image: new URL('../../img/keitsteticaspa_web_kanarostudio.webp', import.meta.url).href, alt: 'Keit Stética Spa confió en nosotros' },
-  { id: 3, image: new URL('../../img/mariluzbrigstone_web_kanarostudio.webp', import.meta.url).href, alt: 'Mariluz Brigstone confió en nosotros' },
-  { id: 4, image: new URL('../../img/mariacristina_brand_kanarostudio.webp', import.meta.url).href, alt: 'María Cristina confió en nosotros' },
-  { id: 5, image: new URL('../../img/anybekinpower_brand_kanarostudio.webp', import.meta.url).href, alt: 'Anybe Kinpower confió en nosotros' },
-  { id: 6, image: new URL('../../img/keitsteticaspa_brand_kanarostudio.webp', import.meta.url).href, alt: 'Keit Stética Spa confió en nosotros' },
+  { id: 1, image: '/images/project-luisa-abanto-coach.webp', alt: 'Diseño web para la marca de coaching Luisa Abanto Coach' },
+  { id: 2, image: '/images/project-keit-estetica-spa.webp', alt: 'Diseño web para Keit Estética Spa' },
+  { id: 3, image: '/images/project-mariluz-brigstone.webp', alt: 'Diseño web para la marca Mariluz Brigstone' },
+  { id: 4, image: '/images/project-maria-cristina-brand.webp', alt: 'Diseño de identidad de marca para María Cristina' },
+  { id: 5, image: '/images/project-anybe-kinpower-brand.webp', alt: 'Diseño de identidad de marca para Anybe Kinpower' },
+  { id: 6, image: '/images/project-keit-estetica-spa-brand.webp', alt: 'Diseño de identidad de marca para Keit Estética Spa' },
 ];
 
 export const socialLinks = [

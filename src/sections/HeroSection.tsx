@@ -3,11 +3,11 @@ import { WhatsAppLink } from '../components/WhatsAppLink';
 export function HeroSection() {
   return (
     <section className="hero" id="inicio">
-      <div className="hero-decoration hero-decoration-top" style={{ backgroundImage: `url(${new URL('../../img/kanarostudio_hero_superior.webp', import.meta.url).href})` }} aria-hidden="true" />
-      <div className="hero-decoration hero-decoration-bottom" style={{ backgroundImage: `url(${new URL('../../img/kanarostudio_hero_inferior.webp', import.meta.url).href})` }} aria-hidden="true" />
+      <div className="hero-decoration hero-decoration-top" style={{ backgroundImage: 'url(/images/hero-decoration-top.webp)' }} aria-hidden="true" />
+      <div className="hero-decoration hero-decoration-bottom" style={{ backgroundImage: 'url(/images/hero-decoration-bottom.webp)' }} aria-hidden="true" />
       <div className="hero-copy">
         <p className="eyebrow eyebrow-lilac">AGENCIA DE MARKETING · LIMA, PERÚ</p>
-        <h1><img className="hero-title-mark" src="/assets/hero-title-mark.svg" alt="" aria-hidden="true" width="42" height="45" /><em>Damos vida</em> a marcas hechas para <span className="hero-growth">crecer</span><img className="hero-title-check" src={new URL('../../img/check_ascendente.webp', import.meta.url).href} alt="" aria-hidden="true" /></h1>
+        <h1><img className="hero-title-mark" src="/assets/hero-title-mark.svg" alt="" aria-hidden="true" width="42" height="45" /><em>Damos vida</em> a marcas hechas para <span className="hero-growth">crecer</span><img className="hero-title-check" src="/images/hero-growth-check.webp" alt="" aria-hidden="true" width="64" height="64" /></h1>
         <p className="hero-description">
           Estrategia, diseño y tecnología para transformar el valor de tu marca o negocio en experiencias y soluciones que conectan, funcionan y están hechas para crecer.
         </p>

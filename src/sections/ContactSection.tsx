@@ -9,7 +9,7 @@ export function ContactSection() {
           <p>Nos encantará poner nuestras tres piezas en juego.</p>
         </div>
         <WhatsAppLink className="button button-light" message="Hola, equipo Kanaro. Me gustaría agendar una reunión para conversar sobre mi proyecto.">Agendemos una reunión</WhatsAppLink>
-        <img className="contact-texture" src="/assets/impact-section.png" alt="" />
+        <img className="contact-texture" src="/images/impact-background-texture.png" alt="" />
       </div>
     </section>
   );

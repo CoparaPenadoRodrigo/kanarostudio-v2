@@ -518,7 +518,7 @@ p b {
 	inset: -1% auto auto -18%;
 	width: 46%;
 	height: 96%;
-	background: url("/assets/impact-section.png") center / cover no-repeat;
+	background: url("/images/impact-background-texture.png") center / cover no-repeat;
 	content: "";
 	opacity: 0.06;
 	pointer-events: none;
